@@ -2,7 +2,7 @@
 
 I analyzed 742 raw e-commerce checkout records to see how customers pay, which payment gateways handle the most volume, and where checkouts drop off.
 
-![Dashboard Preview](dashboard_preview.png)
+![Dashboard Preview](Screenshot%202026-12-22%20123124.png)
 
 ## What I Did
 - **Cleaned the data (SQL & Power Query):** Standardized missing values (`-`, `unknown`, `N/A`), fixed text casing, and filtered out 31 test and duplicate rows using `is_excluded_or_dup = 0` so the report only reflects 711 valid checkouts.
