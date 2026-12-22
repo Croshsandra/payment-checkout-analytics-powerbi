@@ -21,3 +21,6 @@ I analyzed 742 raw e-commerce checkout records to see how customers pay, which p
 - `schema_and_cleaning_notes.sql` — exported table structure (`clean_payment_checkout`)
 
 *Note: My original SQL cleaning queries were run in Workbench without being saved as a `.sql` file, so this repo includes the exported table structure (`clean_payment_checkout`) alongside the cleaned CSV and Power BI report.*
+## Contact
+- **Email:** Chikeluesandra@gmail.com
+- **LinkedIn:** [Chikelue (Ugochi) Sandra](www.linkedin.com/in/chikelue-sandra-383112375)
